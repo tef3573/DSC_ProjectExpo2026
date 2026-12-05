@@ -2,79 +2,79 @@
   "metadata": {
     "strategy_name": "Black CEO Equal-Weight Portfolio",
     "backtest_start": "2000-01-03",
-    "backtest_end": "2026-12-03",
-    "trading_sessions": 6771,
+    "backtest_end": "2026-12-04",
+    "trading_sessions": 6772,
     "rf_annual": 0.015,
     "min_diversification": 3,
     "transaction_fee_bps": 10.0
   },
   "strategy_performance": {
-    "cagr_net": 0.12912189519232276,
-    "cagr_gross": 0.12995003686411755,
-    "annualized_volatility": 0.3831482580427424,
-    "sharpe_ratio": 0.4446335370982893,
-    "sortino_ratio": 0.8329302452982266,
-    "calmar_ratio": 0.18331331490447708,
-    "max_drawdown": 0.7043781585620609,
-    "cumulative_multiple_net": 26.127379107575738,
-    "cumulative_multiple_gross": 26.647180507679263,
-    "mean_daily_turnover": 0.0029104667309841474,
-    "annualized_turnover": 0.7334376162080052,
-    "total_transaction_friction_cost": 0.01970677023549366
+    "cagr_net": 0.12922835410803968,
+    "cagr_gross": 0.13005645178334202,
+    "annualized_volatility": 0.38312020918608436,
+    "sharpe_ratio": 0.44488804020917333,
+    "sortino_ratio": 0.8334073640000351,
+    "calmar_ratio": 0.18346445907011846,
+    "max_drawdown": 0.704378138212861,
+    "cumulative_multiple_net": 26.206285142124486,
+    "cumulative_multiple_gross": 26.7276565395607,
+    "mean_daily_turnover": 0.002910037883390597,
+    "annualized_turnover": 0.7333295466144305,
+    "total_transaction_friction_cost": 0.019706776546321123
   },
   "benchmark_spy_full_horizon": {
-    "observations": 6771,
+    "observations": 6772,
     "start_date": "2000-01-03",
-    "end_date": "2026-12-03",
-    "strategy_cagr": 0.12912189519232276,
-    "benchmark_cagr": 0.0811193891782136,
-    "strategy_volatility": 0.3831482580427424,
-    "benchmark_volatility": 0.19267595794233794,
-    "strategy_sharpe": 0.4446335370982893,
-    "benchmark_sharpe": 0.4239542519321013,
-    "strategy_mdd": 0.7043781585620609,
-    "benchmark_mdd": 0.5518945976884702,
-    "beta": 0.8635489904625248,
-    "alpha_annual": 0.09982088232254753,
-    "tracking_error": 0.34613549975094754
+    "end_date": "2026-12-04",
+    "strategy_cagr": 0.12922835410803968,
+    "benchmark_cagr": 0.08049840433219813,
+    "strategy_volatility": 0.38312020918608436,
+    "benchmark_volatility": 0.1926847559847585,
+    "strategy_sharpe": 0.44488804020917333,
+    "benchmark_sharpe": 0.42096093219933683,
+    "strategy_mdd": 0.704378138212861,
+    "benchmark_mdd": 0.5518945976884698,
+    "beta": 0.8633080947514652,
+    "alpha_annual": 0.10042030148193415,
+    "tracking_error": 0.3461267307448719
   },
   "benchmark_rsp_isolated": {
-    "observations": 5936,
+    "observations": 5937,
     "start_date": "2003-05-02",
-    "end_date": "2026-12-03",
-    "strategy_cagr": 0.13438726249563904,
-    "benchmark_cagr": 0.11271475031569711,
-    "strategy_volatility": 0.3978397481775193,
-    "benchmark_volatility": 0.19684804041885215,
-    "strategy_sharpe": 0.45095412289693326,
-    "benchmark_sharpe": 0.565666967196518,
-    "strategy_mdd": 0.7043781585620612,
-    "benchmark_mdd": 0.59922841434462,
-    "beta": 0.9033826550795104,
-    "alpha_annual": 0.07881542396160005,
-    "tracking_error": 0.35639163064181417
+    "end_date": "2026-12-04",
+    "strategy_cagr": 0.1345083524661388,
+    "benchmark_cagr": 0.11266036371693766,
+    "strategy_volatility": 0.39780649111816296,
+    "benchmark_volatility": 0.19683160451788387,
+    "strategy_sharpe": 0.4512317636257675,
+    "benchmark_sharpe": 0.5654492755632494,
+    "strategy_mdd": 0.7043781382128603,
+    "benchmark_mdd": 0.5992294576266771,
+    "beta": 0.9033788418545047,
+    "alpha_annual": 0.07895840589025031,
+    "tracking_error": 0.35636224430341734
   },
   "timeseries_arima": {
     "series_name": "Black_CEO_Net_Excess",
-    "oos_sessions": 6519,
+    "oos_sessions": 6520,
     "ljung_box_pvalues": {
-      "lag_1": 0.1756325428765928,
-      "lag_5": 2.3667390944143104e-34,
-      "lag_10": 2.5620042093483825e-32,
-      "lag_21": 5.174444360228194e-32
+      "lag_1": 0.17557755628626232,
+      "lag_5": 2.3264321323230037e-34,
+      "lag_10": 2.517052603275878e-32,
+      "lag_21": 5.123745957346137e-32
     },
     "arima_order": [
       1,
       0,
       1
     ],
-    "mean_benchmark_rmse": 0.024324013561396716,
-    "arima_oos_rmse": 0.02433344472238956,
-    "arima_oos_r2": -0.000775611257018527,
-    "arima_directional_accuracy": 0.5083601779414021,
-    "arimax_oos_rmse": 0.024327081662588186,
-    "arimax_oos_r2": -0.00025228523086262555,
-    "arimax_directional_accuracy": 0.5169504525233931
+    "mean_benchmark_rmse": 0.02432216411273845,
+    "arima_oos_rmse": 0.024331594087184914,
+    "arima_oos_r2": -0.0007755726386771133,
+    "arima_directional_accuracy": 0.5084355828220859,
+    "arimax_oos_rmse": 0.0243252261098705,
+    "arimax_oos_r2": -0.0002518024185920176,
+    "arimax_directional_accuracy": 0.5170245398773006
   },
   "macro_regime_attribution": [
     {
@@ -88,31 +88,31 @@
       "series": {
         "Black_CEO_Net": {
           "sessions": 648,
-          "cumulative_return": 0.08162266988067013,
-          "annualized_return": 0.030983447372588957,
-          "excess_cumulative_vs_spy": 0.5080592387186523,
-          "annualized_volatility": 0.2647702839523592,
-          "max_drawdown": 0.302645292366686,
+          "cumulative_return": 0.08162255938933582,
+          "annualized_return": 0.030983406415443726,
+          "excess_cumulative_vs_spy": 0.5080584768592759,
+          "annualized_volatility": 0.26477035384335507,
+          "max_drawdown": 0.3026452599070691,
           "recovery_days": 99,
-          "downside_capture_vs_spy": 0.6213053925876431
+          "downside_capture_vs_spy": 0.6213039348323136
         },
         "Convex_Quality_Net": {
           "sessions": 648,
           "cumulative_return": -0.33805265746781843,
           "annualized_return": -0.14823414218580777,
-          "excess_cumulative_vs_spy": 0.08838391137016377,
+          "excess_cumulative_vs_spy": 0.0883832600021216,
           "annualized_volatility": 0.291907677848036,
           "max_drawdown": 0.5190322951815743,
           "recovery_days": null,
-          "downside_capture_vs_spy": 0.6697908949284284
+          "downside_capture_vs_spy": 0.6697908185369384
         },
         "SPY_Daily": {
           "sessions": 648,
-          "cumulative_return": -0.4264365688379822,
-          "annualized_return": -0.19440825011331953,
+          "cumulative_return": -0.42643591746994003,
+          "annualized_return": -0.19440789433016037,
           "excess_cumulative_vs_spy": 0.0,
-          "annualized_volatility": 0.23733479291019394,
-          "max_drawdown": 0.47515837122880256,
+          "annualized_volatility": 0.23733499953303488,
+          "max_drawdown": 0.4751578258226333,
           "recovery_days": null,
           "downside_capture_vs_spy": 1.0
         },
@@ -139,43 +139,43 @@
       "series": {
         "Black_CEO_Net": {
           "sessions": 356,
-          "cumulative_return": -0.6576603929368043,
-          "annualized_return": -0.5317708684047555,
-          "excess_cumulative_vs_spy": -0.10998625558016406,
-          "annualized_volatility": 0.4367764969251459,
-          "max_drawdown": 0.6604539377500125,
+          "cumulative_return": -0.657660392482795,
+          "annualized_return": -0.5317708679651969,
+          "excess_cumulative_vs_spy": -0.10998625512615556,
+          "annualized_volatility": 0.4367770746937328,
+          "max_drawdown": 0.6604539347288061,
           "recovery_days": null,
-          "downside_capture_vs_spy": 0.9410772676289908
+          "downside_capture_vs_spy": 0.9410776370020961
         },
         "Convex_Quality_Net": {
           "sessions": 356,
           "cumulative_return": -0.591343176139311,
           "annualized_return": -0.4692446264521214,
-          "excess_cumulative_vs_spy": -0.0436690387826707,
+          "excess_cumulative_vs_spy": -0.04366903878267159,
           "annualized_volatility": 0.4949733823030778,
           "max_drawdown": 0.6737976056866852,
           "recovery_days": null,
-          "downside_capture_vs_spy": 1.0839649629452583
+          "downside_capture_vs_spy": 1.083966054651045
         },
         "SPY_Daily": {
           "sessions": 356,
-          "cumulative_return": -0.5476741373566403,
-          "annualized_return": -0.4296964677778077,
+          "cumulative_return": -0.5476741373566394,
+          "annualized_return": -0.4296964677778069,
           "excess_cumulative_vs_spy": 0.0,
-          "annualized_volatility": 0.38096151157988406,
-          "max_drawdown": 0.5518945976884656,
+          "annualized_volatility": 0.38096152830827174,
+          "max_drawdown": 0.5518945976884647,
           "recovery_days": null,
           "downside_capture_vs_spy": 1.0
         },
         "RSP_Daily": {
           "sessions": 356,
-          "cumulative_return": -0.5886981077131421,
-          "annualized_return": -0.4668151457762705,
-          "excess_cumulative_vs_spy": -0.04102397035650185,
-          "annualized_volatility": 0.40129701934797185,
-          "max_drawdown": 0.5915732840952462,
+          "cumulative_return": -0.588698107713143,
+          "annualized_return": -0.46681514577627126,
+          "excess_cumulative_vs_spy": -0.041023970356503625,
+          "annualized_volatility": 0.401295676698435,
+          "max_drawdown": 0.5915732840952471,
           "recovery_days": null,
-          "downside_capture_vs_spy": 1.082761248568701
+          "downside_capture_vs_spy": 1.0827571553971327
         }
       }
     },
@@ -190,43 +190,43 @@
       "series": {
         "Black_CEO_Net": {
           "sessions": 2756,
-          "cumulative_return": 9.60469892038998,
-          "annualized_return": 0.2409902046773038,
-          "excess_cumulative_vs_spy": 4.396970524082299,
-          "annualized_volatility": 0.29550490372542293,
-          "max_drawdown": 0.45105350085157175,
+          "cumulative_return": 9.604701284319376,
+          "annualized_return": 0.2409902299717861,
+          "excess_cumulative_vs_spy": 4.396970870153672,
+          "annualized_volatility": 0.29550488443206635,
+          "max_drawdown": 0.4510535079831993,
           "recovery_days": 420,
-          "downside_capture_vs_spy": 0.8210722590069919
+          "downside_capture_vs_spy": 0.8210733030333499
         },
         "Convex_Quality_Net": {
           "sessions": 2756,
           "cumulative_return": 6.79866087309698,
           "annualized_return": 0.20660054062235855,
-          "excess_cumulative_vs_spy": 1.5909324767892992,
+          "excess_cumulative_vs_spy": 1.5909304589312772,
           "annualized_volatility": 0.2731502228677072,
           "max_drawdown": 0.4406769370472273,
           "recovery_days": 417,
-          "downside_capture_vs_spy": 1.108886432223294
+          "downside_capture_vs_spy": 1.1088865044622107
         },
         "SPY_Daily": {
           "sessions": 2756,
-          "cumulative_return": 5.207728396307681,
-          "annualized_return": 0.18168923969466944,
+          "cumulative_return": 5.207730414165703,
+          "annualized_return": 0.18168927481692854,
           "excess_cumulative_vs_spy": 0.0,
-          "annualized_volatility": 0.15495218939054772,
-          "max_drawdown": 0.19348941610695405,
+          "annualized_volatility": 0.1549522454216184,
+          "max_drawdown": 0.19348941610695394,
           "recovery_days": 75,
           "downside_capture_vs_spy": 1.0
         },
         "RSP_Daily": {
           "sessions": 2756,
-          "cumulative_return": 5.861887316991192,
-          "annualized_return": 0.19256423002890166,
-          "excess_cumulative_vs_spy": 0.6541589206835106,
-          "annualized_volatility": 0.17193821911812326,
-          "max_drawdown": 0.22880864313834298,
+          "cumulative_return": 5.861887316991168,
+          "annualized_return": 0.19256423002890122,
+          "excess_cumulative_vs_spy": 0.6541569028254646,
+          "annualized_volatility": 0.17193822132027478,
+          "max_drawdown": 0.2288086431383428,
           "recovery_days": 111,
-          "downside_capture_vs_spy": 1.0758148917411976
+          "downside_capture_vs_spy": 1.075813674277305
         }
       }
     },
@@ -241,43 +241,43 @@
       "series": {
         "Black_CEO_Net": {
           "sessions": 472,
-          "cumulative_return": 1.4148425043821744,
-          "annualized_return": 0.6011192810944668,
-          "excess_cumulative_vs_spy": 0.9657704573920896,
-          "annualized_volatility": 1.0665505672305728,
-          "max_drawdown": 0.46112347282259386,
+          "cumulative_return": 1.414840612316905,
+          "annualized_return": 0.6011186113184206,
+          "excess_cumulative_vs_spy": 0.9657687113002444,
+          "annualized_volatility": 1.0665503561698906,
+          "max_drawdown": 0.4611239256833912,
           "recovery_days": 61,
-          "downside_capture_vs_spy": 1.2557645036129441
+          "downside_capture_vs_spy": 1.2557669684367307
         },
         "Convex_Quality_Net": {
           "sessions": 472,
           "cumulative_return": 1.4020187999206533,
           "annualized_return": 0.5965741599746288,
-          "excess_cumulative_vs_spy": 0.9529467529305684,
+          "excess_cumulative_vs_spy": 0.9529468989039926,
           "annualized_volatility": 0.6278244505790994,
           "max_drawdown": 0.38010548045503434,
           "recovery_days": 60,
-          "downside_capture_vs_spy": 0.7832454514658133
+          "downside_capture_vs_spy": 0.7832460284830396
         },
         "SPY_Daily": {
           "sessions": 472,
-          "cumulative_return": 0.44907204699008485,
-          "annualized_return": 0.2190055044315815,
+          "cumulative_return": 0.4490719010166606,
+          "annualized_return": 0.21900543887020918,
           "excess_cumulative_vs_spy": 0.0,
-          "annualized_volatility": 0.26030673464074006,
-          "max_drawdown": 0.3344384035679059,
+          "annualized_volatility": 0.26030671794180305,
+          "max_drawdown": 0.33443818633076455,
           "recovery_days": 95,
           "downside_capture_vs_spy": 1.0
         },
         "RSP_Daily": {
           "sessions": 472,
-          "cumulative_return": 0.42152941788976706,
-          "annualized_return": 0.2065799111273765,
-          "excess_cumulative_vs_spy": -0.027542629100317795,
-          "annualized_volatility": 0.2916121134463791,
-          "max_drawdown": 0.3901044171839547,
+          "cumulative_return": 0.42153036448745884,
+          "annualized_return": 0.2065803400946442,
+          "excess_cumulative_vs_spy": -0.02754153652920177,
+          "annualized_volatility": 0.29161228772371084,
+          "max_drawdown": 0.3901044171839546,
           "recovery_days": 161,
-          "downside_capture_vs_spy": 1.0593573708322503
+          "downside_capture_vs_spy": 1.0593595065629757
         }
       }
     },
@@ -292,43 +292,43 @@
       "series": {
         "Black_CEO_Net": {
           "sessions": 458,
-          "cumulative_return": -0.20665590511694354,
-          "annualized_return": -0.11959616672170392,
-          "excess_cumulative_vs_spy": -0.09509889576864627,
-          "annualized_volatility": 0.3113534674709844,
-          "max_drawdown": 0.263488624485181,
+          "cumulative_return": -0.20665572254261488,
+          "annualized_return": -0.11959605524218542,
+          "excess_cumulative_vs_spy": -0.09509851389886048,
+          "annualized_volatility": 0.31135340225304836,
+          "max_drawdown": 0.26348865924098447,
           "recovery_days": null,
-          "downside_capture_vs_spy": 1.2299875699744394
+          "downside_capture_vs_spy": 1.2299886000928406
         },
         "Convex_Quality_Net": {
           "sessions": 458,
           "cumulative_return": -0.08465688556738638,
           "annualized_return": -0.04750486171029367,
-          "excess_cumulative_vs_spy": 0.02690012378091089,
+          "excess_cumulative_vs_spy": 0.026900323076368027,
           "annualized_volatility": 0.27468739819485455,
           "max_drawdown": 0.21447930048233632,
           "recovery_days": 23,
-          "downside_capture_vs_spy": 0.9633305280699737
+          "downside_capture_vs_spy": 0.9633315478738841
         },
         "SPY_Daily": {
           "sessions": 458,
-          "cumulative_return": -0.11155700934829726,
-          "annualized_return": -0.06300980846476267,
+          "cumulative_return": -0.1115572086437544,
+          "annualized_return": -0.06300992411271922,
           "excess_cumulative_vs_spy": 0.0,
-          "annualized_volatility": 0.2009162854361277,
-          "max_drawdown": 0.24496367979338132,
+          "annualized_volatility": 0.2009163079041803,
+          "max_drawdown": 0.24496407121657948,
           "recovery_days": null,
           "downside_capture_vs_spy": 1.0
         },
         "RSP_Daily": {
           "sessions": 458,
-          "cumulative_return": -0.15214769681531837,
-          "annualized_return": -0.08681144100807792,
-          "excess_cumulative_vs_spy": -0.0405906874670211,
-          "annualized_volatility": 0.19310435251310984,
-          "max_drawdown": 0.21384392500849259,
+          "cumulative_return": -0.15214759550010237,
+          "annualized_return": -0.0868113809667922,
+          "excess_cumulative_vs_spy": -0.04059038685634797,
+          "annualized_volatility": 0.19310477029905862,
+          "max_drawdown": 0.2138439250084929,
           "recovery_days": null,
-          "downside_capture_vs_spy": 0.9410827133750603
+          "downside_capture_vs_spy": 0.941085239819396
         }
       }
     },
@@ -343,198 +343,198 @@
       "series": {
         "Black_CEO_Net": {
           "sessions": 769,
-          "cumulative_return": 0.928560734771364,
-          "annualized_return": 0.24013931822603451,
-          "excess_cumulative_vs_spy": 0.18688281982599708,
-          "annualized_volatility": 0.1966463126351767,
-          "max_drawdown": 0.17645411804497022,
+          "cumulative_return": 0.9285604398195839,
+          "annualized_return": 0.24013925607299091,
+          "excess_cumulative_vs_spy": 0.18688252487421608,
+          "annualized_volatility": 0.19664637328264892,
+          "max_drawdown": 0.17645409765531012,
           "recovery_days": 95,
-          "downside_capture_vs_spy": 0.8232488937890535
+          "downside_capture_vs_spy": 0.8232499747317433
         },
         "Convex_Quality_Net": {
           "sessions": 763,
           "cumulative_return": 0.7323299687549969,
           "annualized_return": 0.19898508954693672,
-          "excess_cumulative_vs_spy": -0.17929668635791218,
+          "excess_cumulative_vs_spy": -0.1792966863579133,
           "annualized_volatility": 0.17710090624665373,
           "max_drawdown": 0.1670625866744559,
           "recovery_days": 82,
-          "downside_capture_vs_spy": 0.6849663345609402
+          "downside_capture_vs_spy": 0.6849667902913235
         },
         "SPY_Daily": {
           "sessions": 769,
-          "cumulative_return": 0.741677914945367,
-          "annualized_return": 0.1994019633265227,
+          "cumulative_return": 0.7416779149453678,
+          "annualized_return": 0.19940196332652294,
           "excess_cumulative_vs_spy": 0.0,
-          "annualized_volatility": 0.15651695079279165,
-          "max_drawdown": 0.18755238133579147,
+          "annualized_volatility": 0.15651695456599726,
+          "max_drawdown": 0.18755238133579155,
           "recovery_days": 54,
           "downside_capture_vs_spy": 1.0
         },
         "RSP_Daily": {
           "sessions": 769,
-          "cumulative_return": 0.6292280880053653,
-          "annualized_return": 0.17345409965881853,
-          "excess_cumulative_vs_spy": -0.11244982694000161,
-          "annualized_volatility": 0.14024088570332363,
-          "max_drawdown": 0.17809527900020433,
+          "cumulative_return": 0.6292268084150843,
+          "annualized_return": 0.17345379764315583,
+          "excess_cumulative_vs_spy": -0.11245110653028356,
+          "annualized_volatility": 0.14024069750292917,
+          "max_drawdown": 0.17809527900020344,
           "recovery_days": 63,
-          "downside_capture_vs_spy": 0.744224049743745
+          "downside_capture_vs_spy": 0.7442226041612594
         }
       }
     }
   ],
   "timeseries_garch": {
     "Black_CEO_Net": {
-      "n_obs": 6770,
-      "mu": 0.0007352173871988071,
-      "omega": 1.0997600877146083e-05,
-      "alpha": 0.21975938353914926,
+      "n_obs": 6771,
+      "mu": 0.0007355548580909542,
+      "omega": 1.1017318340457729e-05,
+      "alpha": 0.21984103908327424,
       "gamma": 0.0,
-      "beta": 0.7780723603445295,
-      "persistence": 0.9978317438836788,
-      "half_life_days": 319.3328699440171,
-      "unconditional_ann_vol": 1.130560889553498,
-      "log_likelihood": 18593.261993474036
+      "beta": 0.7778827242560387,
+      "persistence": 0.9977237633393129,
+      "half_life_days": 304.1678439609579,
+      "unconditional_ann_vol": 1.1044079207183686,
+      "log_likelihood": 18596.630521822713
     },
     "Convex_Quality_Net": {
       "n_obs": 6756,
       "mu": 0.000538068378698363,
-      "omega": 6.888683622336735e-06,
-      "alpha": 0.20468127539535697,
+      "omega": 6.994353395209208e-06,
+      "alpha": 0.20201875801681332,
       "gamma": 0.0,
-      "beta": 0.7943141506629754,
-      "persistence": 0.9989954260583324,
-      "half_life_days": 689.6445694092226,
-      "unconditional_ann_vol": 1.3145509876022698,
-      "log_likelihood": 19266.304616372916
+      "beta": 0.7969625595428806,
+      "persistence": 0.998981317559694,
+      "half_life_days": 680.088361933367,
+      "unconditional_ann_vol": 1.3153903340512754,
+      "log_likelihood": 19265.98715148733
     },
     "SPY_Daily": {
-      "n_obs": 6771,
-      "mu": 0.0003832335076988994,
-      "omega": 2.668486111894786e-06,
-      "alpha": 0.12763403032621856,
+      "n_obs": 6772,
+      "mu": 0.0003809595508941409,
+      "omega": 2.6685734341229893e-06,
+      "alpha": 0.12763418714218497,
       "gamma": 0.0,
-      "beta": 0.8528125837874261,
-      "persistence": 0.9804466141136446,
-      "half_life_days": 35.10124508590128,
-      "unconditional_ann_vol": 0.18544783102526158,
-      "log_likelihood": 21878.072035346082
+      "beta": 0.8528126416222472,
+      "persistence": 0.9804468287644322,
+      "half_life_days": 35.1016342501042,
+      "unconditional_ann_vol": 0.18545188317067154,
+      "log_likelihood": 21880.741756532643
     }
   },
   "timeseries_gjr_garch": {
     "Black_CEO_Net": {
-      "n_obs": 6770,
-      "mu": 0.0007352173871988071,
-      "omega": 1.2340036050143909e-05,
-      "alpha": 0.20748181171435492,
-      "gamma": 0.06012208595376475,
-      "beta": 0.7614504091247544,
-      "persistence": 0.9989932638159917,
-      "half_life_days": 688.1626237524166,
-      "unconditional_ann_vol": 1.7575214958557819,
-      "log_likelihood": 18592.94155692246
+      "n_obs": 6771,
+      "mu": 0.0007355548580909542,
+      "omega": 1.0799893944293418e-05,
+      "alpha": 0.20000314999816501,
+      "gamma": 0.0350294117536717,
+      "beta": 0.7803874358086679,
+      "persistence": 0.9979052916836687,
+      "half_life_days": 330.5572192865697,
+      "unconditional_ann_vol": 1.1398514007827267,
+      "log_likelihood": 18598.18537836238
     },
     "Convex_Quality_Net": {
       "n_obs": 6756,
       "mu": 0.000538068378698363,
-      "omega": 4.957705078365368e-06,
-      "alpha": 0.08418639548396303,
-      "gamma": 0.16852607805894823,
-      "beta": 0.8305427795744912,
-      "persistence": 0.9989922140879284,
-      "half_life_days": 687.4454599779297,
-      "unconditional_ann_vol": 1.1134134747669895,
-      "log_likelihood": 19207.54849872885
+      "omega": 1.3899496651221953e-05,
+      "alpha": 0.17682056313597488,
+      "gamma": 0.24619283534001898,
+      "beta": 0.6988901067923785,
+      "persistence": 0.9988070875983629,
+      "half_life_days": 580.7079090034304,
+      "unconditional_ann_vol": 1.713545063708609,
+      "log_likelihood": 19202.010221665303
     },
     "SPY_Daily": {
-      "n_obs": 6771,
-      "mu": 0.0003832335076988994,
-      "omega": 2.862009977801503e-06,
-      "alpha": 0.03255526347420954,
-      "gamma": 0.1930609934641646,
-      "beta": 0.8495744689982117,
-      "persistence": 0.9786602292045035,
-      "half_life_days": 32.133653051908446,
-      "unconditional_ann_vol": 0.1838404044956363,
-      "log_likelihood": 22014.58241544074
+      "n_obs": 6772,
+      "mu": 0.0003809595508941409,
+      "omega": 2.8611916672323896e-06,
+      "alpha": 0.032549570507660344,
+      "gamma": 0.19313251250893146,
+      "beta": 0.8496025613012381,
+      "persistence": 0.9787183880633642,
+      "half_life_days": 32.222422569690515,
+      "unconditional_ann_vol": 0.18406511492178435,
+      "log_likelihood": 22017.33177766812
     }
   },
   "timeseries_subperiods": {
     "pre_2010": {
       "Black_CEO_Net": {
         "n_obs": 2514,
-        "mu": 0.00042510092992920924,
-        "omega": 7.471499451703675e-07,
-        "alpha": 0.0514653144980472,
+        "mu": 0.0004251014690531017,
+        "omega": 7.598596713762559e-07,
+        "alpha": 0.05171716388749992,
         "gamma": 0.0,
-        "beta": 0.943932102263707,
-        "persistence": 0.9953974167617543,
-        "half_life_days": 150.25275687990938,
-        "unconditional_ann_vol": 0.2022568918906607,
-        "log_likelihood": 7314.480696321287
+        "beta": 0.9436070282475746,
+        "persistence": 0.9953241921350745,
+        "half_life_days": 147.89431541874802,
+        "unconditional_ann_vol": 0.20236650889534827,
+        "log_likelihood": 7314.399776190845
       },
       "Convex_Quality_Net": {
         "n_obs": 2514,
         "mu": 0.00029203421429616126,
-        "omega": 1.1195633678994395e-06,
-        "alpha": 0.052697969905494975,
+        "omega": 1.1195361839391564e-06,
+        "alpha": 0.05269780765206951,
         "gamma": 0.0,
-        "beta": 0.9427798662259774,
-        "persistence": 0.9954778361314724,
-        "half_life_days": 152.9309317803365,
-        "unconditional_ann_vol": 0.24977643486129178,
-        "log_likelihood": 6904.507400842178
+        "beta": 0.942780251532065,
+        "persistence": 0.9954780591841346,
+        "half_life_days": 152.9384924879904,
+        "unconditional_ann_vol": 0.24977956262930717,
+        "log_likelihood": 6904.507646662416
       },
       "SPY_Daily": {
         "n_obs": 2515,
-        "mu": 6.327426537664852e-05,
-        "omega": 1.1838284105334526e-06,
-        "alpha": 0.0766194896657244,
+        "mu": 6.327448862225137e-05,
+        "omega": 1.1837839505303794e-06,
+        "alpha": 0.0766589191496242,
         "gamma": 0.0,
-        "beta": 0.9159390529061457,
-        "persistence": 0.9925585425718702,
-        "half_life_days": 92.79969200281964,
-        "unconditional_ann_vol": 0.2002237766248789,
-        "log_likelihood": 7779.812661434701
+        "beta": 0.9158997003903856,
+        "persistence": 0.9925586195400098,
+        "half_life_days": 92.8006554478893,
+        "unconditional_ann_vol": 0.20022105223664163,
+        "log_likelihood": 7779.8110517533805
       }
     },
     "post_2010": {
       "Black_CEO_Net": {
-        "n_obs": 4256,
-        "mu": 0.000918401779486347,
-        "omega": 4.573201273795357e-05,
-        "alpha": 0.30565310492641834,
+        "n_obs": 4257,
+        "mu": 0.0009188951963670085,
+        "omega": 4.5732185122039526e-05,
+        "alpha": 0.3059402338876044,
         "gamma": 0.0,
-        "beta": 0.599431267014584,
-        "persistence": 0.9050843719410024,
-        "half_life_days": 6.950438791038995,
-        "unconditional_ann_vol": 0.3484508797764693,
-        "log_likelihood": 11417.93579431888
+        "beta": 0.5991852027776498,
+        "persistence": 0.9051254366652541,
+        "half_life_days": 6.953602282030312,
+        "unconditional_ann_vol": 0.3485269387959344,
+        "log_likelihood": 11421.388382790445
       },
       "Convex_Quality_Net": {
         "n_obs": 4242,
         "mu": 0.0006838792908405449,
-        "omega": 1.1331442458739966e-05,
-        "alpha": 0.2857333840408525,
+        "omega": 1.1328484246116319e-05,
+        "alpha": 0.2856023212455628,
         "gamma": 0.0,
-        "beta": 0.7122823464339142,
-        "persistence": 0.9980157304747668,
-        "half_life_days": 348.97439520487785,
-        "unconditional_ann_vol": 1.1996167968259057,
-        "log_likelihood": 12430.553863338238
+        "beta": 0.7123956880751512,
+        "persistence": 0.9979980093207139,
+        "half_life_days": 345.88228551003164,
+        "unconditional_ann_vol": 1.1941397283599526,
+        "log_likelihood": 12430.55382028067
       },
       "SPY_Daily": {
-        "n_obs": 4256,
-        "mu": 0.0005723071671069024,
-        "omega": 3.84000470996029e-06,
-        "alpha": 0.16120877604672662,
+        "n_obs": 4257,
+        "mu": 0.0005686452289805403,
+        "omega": 3.840880400249144e-06,
+        "alpha": 0.1612862429083005,
         "gamma": 0.0,
-        "beta": 0.8052087011165286,
-        "persistence": 0.9664174771632552,
-        "half_life_days": 20.29156973174325,
-        "unconditional_ann_vol": 0.16974988531634388,
-        "log_likelihood": 14124.523653865235
+        "beta": 0.8052307083234769,
+        "persistence": 0.9665169512317774,
+        "half_life_days": 20.35289495394658,
+        "unconditional_ann_vol": 0.17002123430605662,
+        "log_likelihood": 14127.16440282625
       }
     }
   },
@@ -542,11 +542,11 @@
     "pre_2010": {
       "Black_CEO_Net": {
         "n_obs": 2515,
-        "cagr": 0.07106587038940404,
-        "annualized_volatility": 0.27826136784830635,
-        "sharpe_ratio": 0.3313421055317759,
-        "sortino_ratio": 0.5002006098063284,
-        "max_drawdown": 0.7043781585620607
+        "cagr": 0.07106600120912421,
+        "annualized_volatility": 0.278261419458167,
+        "sharpe_ratio": 0.3313425321258815,
+        "sortino_ratio": 0.500201476180677,
+        "max_drawdown": 0.7043781382128598
       },
       "Convex_Quality_Net": {
         "n_obs": 2515,
@@ -558,21 +558,21 @@
       },
       "SPY_Daily": {
         "n_obs": 2515,
-        "cagr": -0.009121757237201766,
-        "annualized_volatility": 0.22436183811302193,
-        "sharpe_ratio": 0.00470696156894823,
-        "sortino_ratio": 0.006673320334193916,
-        "max_drawdown": 0.5518945976884658
+        "cagr": -0.009121757237201655,
+        "annualized_volatility": 0.2243620986972666,
+        "sharpe_ratio": 0.004707206848040484,
+        "sortino_ratio": 0.006673669242947598,
+        "max_drawdown": 0.5518945976884649
       }
     },
     "post_2010": {
       "Black_CEO_Net": {
-        "n_obs": 4256,
-        "cagr": 0.16489746942927552,
-        "annualized_volatility": 0.43336169487824205,
-        "sharpe_ratio": 0.49969390157111676,
-        "sortino_ratio": 1.0044742171505427,
-        "max_drawdown": 0.47467757953371975
+        "n_obs": 4257,
+        "cagr": 0.16506357311816378,
+        "annualized_volatility": 0.43331105095077627,
+        "sharpe_ratio": 0.5000392597504307,
+        "sortino_ratio": 1.0051686505042103,
+        "max_drawdown": 0.4746778030686429
       },
       "Convex_Quality_Net": {
         "n_obs": 4242,
@@ -583,12 +583,12 @@
         "max_drawdown": 0.44067693704722827
       },
       "SPY_Daily": {
-        "n_obs": 4256,
-        "cagr": 0.13826232501579283,
-        "annualized_volatility": 0.17117558744442965,
-        "sharpe_ratio": 0.7555537312091711,
-        "sortino_ratio": 1.0618070478143375,
-        "max_drawdown": 0.33717256724185185
+        "n_obs": 4257,
+        "cagr": 0.13720867117554247,
+        "annualized_volatility": 0.17119751845132605,
+        "sharpe_ratio": 0.7500666279472152,
+        "sortino_ratio": 1.0538761484128487,
+        "max_drawdown": 0.3371727826976753
       }
     }
   }
