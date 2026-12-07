@@ -235,7 +235,20 @@
     const el = document.getElementById(elId);
     if (!el || !window.Plotly || !payload || !Array.isArray(payload.sector_breakdown)) return;
     const rows = payload.sector_breakdown;
-    const sectors = rows.map((r) => r.sector.replace("Consumer Discretionary", "Cons. Disc.").replace("Information Technology", "Info Tech").replace("Financial Services", "Financials"));
+    const sectors = rows.map((r) =>
+      r.sector
+        .replace("Financial Services", "Fin.")
+        .replace("Consumer Discretionary", "Cons.<br>Disc.")
+        .replace("Consumer Staples", "Cons.<br>Staples")
+        .replace("Healthcare", "Health")
+        .replace("Health Care", "Health")
+        .replace("Information Technology", "Info<br>Tech")
+        .replace("Communication Services", "Comm.")
+        .replace("Real Estate", "Real<br>Est.")
+        .replace("Industrials", "Ind.")
+        .replace("Utilities", "Util.")
+        .replace("Materials", "Mat.")
+    );
     const totals = rows.map((r) => r.total);
     const actives = rows.map((r) => r.active);
 
@@ -258,9 +271,9 @@
 
     const layout = baseLayout({
       barmode: "group",
-      margin: { l: 32, r: 10, t: 6, b: 28 },
-      legend: { orientation: "h", y: 1.18, x: 0, font: { size: 9 } },
-      xaxis: { tickfont: { size: 8.5 }, gridcolor: COLORS.grid },
+      margin: { l: 28, r: 8, t: 18, b: 38 },
+      legend: { orientation: "h", y: 1.22, x: 0, font: { size: 8.5 } },
+      xaxis: { tickangle: 0, automargin: true, tickfont: { size: 8 }, gridcolor: COLORS.grid },
       yaxis: { gridcolor: COLORS.grid, rangemode: "tozero" },
     });
     window.Plotly.react(el, traces, layout, CONFIG);
