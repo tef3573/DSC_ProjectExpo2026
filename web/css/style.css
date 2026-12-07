@@ -275,7 +275,8 @@ body {
 }
 
 .bb-box--sm-row {
-  height: 185px;
+  min-height: 185px;
+  height: auto;
   flex-shrink: 0;
 }
 
