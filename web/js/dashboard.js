@@ -466,14 +466,12 @@
 
       const ctx = macroById[reg.regime_id] || macroById.dot_com_bust;
       const actionVerb = spreadVal >= 0 ? "outperforming" : "trailing";
-      inlineBox.innerHTML = `<div class="bb-amber bb-bold">[${reg.label.toUpperCase()} (${reg.start_date || ""} TO ${reg.end_date || ""}) — INSTITUTIONAL REGIME BRIEFING]</div>`
-        + `<div style="line-height: 1.45; margin-top: 4px;">`
-        + `<strong>1. Macro Environment:</strong> ${ctx.macro} `
-        + `<strong>2. Market Dynamics:</strong> ${ctx.market} `
-        + `<strong>3. BCEOS Placement:</strong> The Black CEO Leadership Index delivered <strong class="${sNum >= 0 ? "bb-green" : "bb-red"}">${sRet}%</strong> cumulative return, ${actionVerb} the benchmark by <strong>${spread}%</strong>. `
-        + `<strong>4. S&amp;P 500 Placement:</strong> Over the identical window, the S&amp;P 500 (SPX) posted <strong>${bRet}%</strong> as a broad large-cap reference. `
-        + `<strong>5. Breadth &amp; Risk Profile:</strong> Portfolio breadth spanned <strong>N=${reg.active_constituents_min}–${reg.active_constituents_max}</strong> active issuers with a <strong>${ddPct}%</strong> max drawdown (${rec}) and <strong>${downCap}x</strong> downside capture vs. SPX.`
-        + `</div>`;
+      inlineBox.innerHTML = `<div class="bb-amber bb-bold" style="margin-bottom: 6px;">[${reg.label.toUpperCase()} (${reg.start_date || ""} TO ${reg.end_date || ""}) — INSTITUTIONAL REGIME BRIEFING]</div>`
+        + `<p style="margin: 0 0 6px 0; line-height: 1.45;"><strong>1. Macro Environment:</strong> ${ctx.macro}</p>`
+        + `<p style="margin: 0 0 6px 0; line-height: 1.45;"><strong>2. Market Dynamics:</strong> ${ctx.market}</p>`
+        + `<p style="margin: 0 0 6px 0; line-height: 1.45;"><strong>3. BCEOS Placement:</strong> The Black CEO Leadership Index delivered <strong class="${sNum >= 0 ? "bb-green" : "bb-red"}">${sRet}%</strong> cumulative return, ${actionVerb} the benchmark by <strong>${spread}%</strong>.</p>`
+        + `<p style="margin: 0 0 6px 0; line-height: 1.45;"><strong>4. S&amp;P 500 Placement:</strong> Over the identical window, the S&amp;P 500 (SPX) posted <strong>${bRet}%</strong> as a broad large-cap reference.</p>`
+        + `<p style="margin: 0; line-height: 1.45;"><strong>5. Breadth &amp; Risk Profile:</strong> Portfolio breadth spanned <strong>N=${reg.active_constituents_min}–${reg.active_constituents_max}</strong> active issuers with a <strong>${ddPct}%</strong> max drawdown (${rec}) and <strong>${downCap}x</strong> downside capture vs. SPX.</p>`;
     };
 
     if (state.selectedRegime && state.selectedRegime !== "ALL") {
