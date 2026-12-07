@@ -270,7 +270,15 @@
     const el = document.getElementById(elId);
     if (!el || !window.Plotly || !payload) return;
     const regimes = payload.timeseries_diagnostics?.macro_regimes || [];
-    const labels = regimes.map((r) => r.label.split("(")[0].trim());
+    const shortNames = [
+      "Dot-Com<br>2000–02",
+      "GFC<br>2007–09",
+      "ZIRP Era<br>2010–19",
+      "COVID<br>2020–21",
+      "Rate Hikes<br>2022–23",
+      "AI & Rates<br>2023–26",
+    ];
+    const labels = regimes.map((r, i) => shortNames[i] || r.label.split("(")[0].trim());
     const bceosRets = regimes.map((r) => Number((r.series?.Black_CEO_Net?.cumulative_return || 0) * 100).toFixed(1));
     const spyRets = regimes.map((r) => Number((r.series?.SPY_Daily?.cumulative_return || 0) * 100).toFixed(1));
     const tenYearProxy = [4.95, 3.65, 2.15, 1.35, 3.88, 4.42];
@@ -307,8 +315,8 @@
 
     const layout = baseLayout({
       barmode: "group",
-      margin: { l: 42, r: 42, t: 16, b: 36 },
-      xaxis: { tickfont: { size: 8.5 }, gridcolor: COLORS.grid },
+      margin: { l: 44, r: 44, t: 16, b: 48 },
+      xaxis: { tickangle: 0, automargin: true, tickfont: { size: 9 }, gridcolor: COLORS.grid },
       yaxis: { ticksuffix: "%", gridcolor: COLORS.grid },
       yaxis2: {
         overlaying: "y",
