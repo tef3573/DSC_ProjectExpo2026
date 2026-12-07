@@ -423,12 +423,51 @@
         if (reg && inlineBox) {
           const s = reg.series?.[state.strategy] || reg.series?.Black_CEO_Net || {};
           const b = reg.series?.SPY_Daily || {};
-          const sRet = (Number(s.cumulative_return || 0) * 100).toFixed(2);
-          const bRet = (Number(b.cumulative_return || 0) * 100).toFixed(2);
-          const rec = s.recovery_days !== null ? `${s.recovery_days} trading days` : "unrecovered within window";
-          inlineBox.innerHTML = `<div class="bb-amber bb-bold">[${reg.label.toUpperCase()} — REGIME BRIEFING]</div>`
-            + `<div>During this macro window (${reg.start_date || ""} to ${reg.end_date || ""}), BCEOS returned <strong class="${Number(sRet) >= 0 ? "bb-green" : "bb-red"}">${sRet}%</strong> vs. SPX <strong>${bRet}%</strong> `
-            + `across <strong>N=${reg.active_constituents_min}–${reg.active_constituents_max}</strong> active issuers, with a max drawdown of <strong>${(Number(s.max_drawdown || 0) * 100).toFixed(2)}%</strong> (${rec}) and <strong>${Number(s.downside_capture_vs_spy || 0).toFixed(2)}x</strong> downside capture.</div>`;
+          const sNum = Number(s.cumulative_return || 0) * 100;
+          const bNum = Number(b.cumulative_return || 0) * 100;
+          const sRet = sNum.toFixed(2);
+          const bRet = bNum.toFixed(2);
+          const spread = (sNum - bNum >= 0 ? "+" : "") + (sNum - bNum).toFixed(2);
+          const ddPct = (Number(s.max_drawdown || 0) * 100).toFixed(2);
+          const downCap = Number(s.downside_capture_vs_spy || 0).toFixed(2);
+          const rec = s.recovery_days !== null ? `recovered peak-to-trough losses in ${s.recovery_days} trading days` : "remained unrecovered within the immediate window due to structural market stress";
+
+          const macroContexts = [
+            {
+              macro: "Following the March 2000 tech bubble peak, the U.S. economy entered the 2001 recession alongside the 9/11 shock and aggressive Federal Reserve rate cuts from 6.50% to 1.75%.",
+              market: "Growth-heavy equity markets suffered a prolonged valuation unwind as speculative internet and telecom multiples collapsed across broad indices.",
+            },
+            {
+              macro: "Triggered by the subprime mortgage collapse and Lehman Brothers' failure, global credit markets froze and triggered the deepest post-war financial crisis despite emergency Fed liquidity.",
+              market: "Equities experienced systemic deleveraging and extreme cross-asset correlation spikes as banking, housing, and industrial sectors sold off simultaneously.",
+            },
+            {
+              macro: "Over a decade of Zero Interest-Rate Policy (ZIRP), Quantitative Easing, and low inflation fueled the longest economic expansion in modern U.S. history.",
+              market: "Falling discount rates and abundant corporate liquidity rewarded operating leverage, balance-sheet restructuring, and secular compounders across U.S. equities.",
+            },
+            {
+              macro: "The February 2020 COVID-19 lockdowns caused an abrupt global demand halt, met immediately by unprecedented fiscal stimulus and emergency zero-rate monetary easing.",
+              market: "After a historic 34% Q1 2020 crash, equities staged a rapid V-shaped recovery led by digital infrastructure, healthcare, and consumer spending.",
+            },
+            {
+              macro: "Four-decade-high inflation forced the Federal Reserve into its fastest tightening cycle since the 1980s, lifting the Fed Funds rate above 5.25% and pushing 10Y Treasury yields past 4%.",
+              market: "Rising real yields compressed equity multiples across duration-sensitive growth and mid-cap stocks while tightening corporate refinancing conditions.",
+            },
+            {
+              macro: "Despite restrictive interest rates and 10Y yields hovering near 4.4%, enterprise AI capital expenditure and resilient corporate earnings sustained U.S. economic growth.",
+              market: "Equity gains broadened beyond mega-cap tech into industrials, financials, and software platforms monetizing AI adoption and productivity gains.",
+            },
+          ];
+
+          const ctx = macroContexts[idx] || macroContexts[0];
+          inlineBox.innerHTML = `<div class="bb-amber bb-bold">[${reg.label.toUpperCase()} (${reg.start_date || ""} TO ${reg.end_date || ""}) — INSTITUTIONAL REGIME BRIEFING]</div>`
+            + `<div style="line-height: 1.45; margin-top: 4px;">`
+            + `<strong>1. Macro Environment:</strong> ${ctx.macro} `
+            + `<strong>2. Market Dynamics:</strong> ${ctx.market} `
+            + `<strong>3. BCEOS Placement:</strong> The Black CEO Leadership Index delivered <strong class="${sNum >= 0 ? "bb-green" : "bb-red"}">${sRet}%</strong> cumulative return, outpacing or trailing the benchmark by <strong>${spread}%</strong>. `
+            + `<strong>4. S&amp;P 500 Placement:</strong> Over the identical window, the S&amp;P 500 (SPX) posted <strong>${bRet}%</strong> as a broad large-cap reference. `
+            + `<strong>5. Breadth &amp; Risk Profile:</strong> Portfolio breadth spanned <strong>N=${reg.active_constituents_min}–${reg.active_constituents_max}</strong> active issuers with a <strong>${ddPct}%</strong> max drawdown (${rec}) and <strong>${downCap}x</strong> downside capture vs. SPX.`
+            + `</div>`;
         }
       });
     });
